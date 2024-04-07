@@ -6,10 +6,10 @@ Essa aplicação trata-se de em cadastro de promoções usando a URL do e-commer
 
 Alguns dos recursos implementados incluem:
 
-- [ ] Preenchimento automático de campos de formulário com AJAX, utilizando dados obtidos da web;
-- [ ] Envio de formulários utilizando AJAX;
-- [ ] Validação de formulários no lado do servidor e exibição de mensagens de validação com AJAX;
-- [ ] Exibição de imagens de carregamento durante requisições AJAX;
+- [x] Preenchimento automático de campos de formulário com AJAX, utilizando dados obtidos da web;
+- [x] Envio de formulários utilizando AJAX;
+- [x] Validação de formulários no lado do servidor e exibição de mensagens de validação com AJAX;
+- [x] Exibição de imagens de carregamento durante requisições AJAX;
 - [ ] Paginação usando AJAX com _Infinite Scroll_;
 - [ ] Implementação de Auto-Complete com AJAX para definição de parâmetros de busca;
 - [ ] Listagem dinâmica de dados na página com AJAX, baseada em seleção de filtros;
